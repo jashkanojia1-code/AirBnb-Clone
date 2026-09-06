@@ -22,7 +22,6 @@ const User = require("./models/user.js");
 const listingRouter = require("./routes/listings.js");
 const reviewRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
-const { getMaxListeners } = require("cluster");
 
 // const MONGO_URL = "mongodb://127.0.0.1:27017/wanderlust";
 

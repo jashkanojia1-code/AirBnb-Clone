@@ -1,14 +1,13 @@
 {
-  
-    "engines": {
-      "node": "24.16.0"
-    },
-  
   "name": "majorproject",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Wanderlust full-stack travel listing application",
+  "main": "app.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
+    "start": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
